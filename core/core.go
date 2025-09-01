@@ -2,6 +2,6 @@ package core
 
 import "fmt"
 
-func helloWorld() {
+func HelloWorld() {
 	fmt.Println("hello Word")
 }
